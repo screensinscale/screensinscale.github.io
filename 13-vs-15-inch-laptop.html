@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 vs 15 inch laptop: size difference side by side | Screens In Scale</title>
+<meta name="description" content="See 13 and 15 inch drawn to scale. The 15.3 has 27% more screen: dimensions in inches and cm, and which one to pick.">
+<link rel="canonical" href="https://screensinscale.github.io/13-vs-15-inch-laptop.html">
+<style>
+:root{color-scheme:light dark;--wall:light-dark(#f2917f,#5b2331);--ink:light-dark(#2a0f14,#ffeae4);--panel:light-dark(#fff,#2a1118);--line:light-dark(#93706f,#a98088);--a:light-dark(#1b3a8c,#4d74dd);--b:light-dark(#fff3c9,#ffe9a6);--bi:#2a0f14;--c:light-dark(#7a1f5c,#a8408a);--wood:light-dark(#8a4b2c,#8d5534);--floor:light-dark(#6d3a2a,#331219);--who:light-dark(#b9503f,#8a4152)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:1240px;margin:auto;padding:16px max(16px,3vw)}header{padding-bottom:0}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:8px 0 14px}h2{font-size:21px;line-height:1.2;margin:0 0 12px}
+p{margin:0 0 10px;max-width:68ch}
+main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px;align-items:start}
+#pic{display:block;width:100%}
+.panel{background:var(--panel);padding:20px;border-radius:6px}.panel+.panel{margin-top:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row+.row,.pair+.row{margin-top:10px}
+button,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:8px 12px}
+input,select{width:100%}button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink);font-weight:600}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}fieldset{border:0;margin:0;padding:0}
+legend{font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:8px}.ka{background:var(--a);color:#fff}.kb{background:var(--b);color:var(--bi)}.kc{background:var(--c);color:#fff}
+label{font-size:14px;display:block;margin-bottom:8px}
+#big{font-size:clamp(26px,4vw,38px);line-height:1.1;font-weight:700;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:8px 6px;border-top:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums}th:first-child{text-align:start;font-weight:400}thead th{border:0}
+.ans{margin:12px 0 0;padding:0;list-style:none}.ans li{padding:8px 0;border-top:1px solid var(--line)}.ans b{display:block}
+#warn{font-weight:700}#warn:empty{display:none}[hidden]{display:none!important}small{font-size:14px}
+@media(max-width:820px){header button{padding:8px 10px;font-size:15px}main{grid-template-columns:minmax(0,1fr)}.panel{padding:16px}th,td{font-size:15px;padding:8px 3px}.scroll span{display:block}}td{white-space:nowrap}
+.text{max-width:1240px;margin:auto;padding:0 max(16px,3vw)}.text h2{margin-top:20px}.text h2:first-child{margin-top:0}.scroll{overflow-x:auto;margin-bottom:12px}.lead{font-size:18px}
+a{color:inherit;text-underline-offset:3px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.links h3{font-size:16px;margin:0}.links ul{list-style:none;margin:0;padding:0}.links a,.links b{display:block;padding:8px 0}
+</style></head><body>
+<header><p><a href="index.html">Screens In Scale: compare any sizes</a></p><h1>13 vs 15 inch laptop</h1><p class="lead">A 15.3 inch laptop has 27% more screen than a 13.6 inch one. It is 1.4 in (3.7 cm) wider and 0.9 in (2.3 cm) taller.</p>
+<div class="row" id="types" hidden role="group" aria-label="Screen type"><button id="t-tv">TV</button><button id="t-monitor">Monitor</button><button id="t-laptop">Laptop</button><button id="t-tablet">Tablet</button></div>
+<div class="row" id="pre" hidden role="group" aria-label="Common comparisons"></div>
+<div class="row" role="group" aria-label="View"><button id="v-over">Overlap</button><button id="v-side">Side by side</button><button id="third"></button></div></header>
+<main><div>
+<svg id="pic" role="img"></svg>
+<div class="panel"><p id="warn" role="alert"></p><p id="big"></p><p id="sub"></p>
+<table><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table>
+<p style="margin:10px 0 0"><small id="note"></small></p></div>
+</div><div>
+<div class="panel"><div class="pair">
+<fieldset><legend class="ka">Screen A</legend><label>Diagonal, inches<input id="da" inputmode="decimal"></label><label>Shape<select id="ra"></select></label></fieldset>
+<fieldset><legend class="kb">Screen B</legend><label>Diagonal, inches<input id="db" inputmode="decimal"></label><label>Shape<select id="rb"></select></label></fieldset>
+<fieldset id="fsc"><legend class="kc">Screen C</legend><label>Diagonal, inches<input id="dc" inputmode="decimal"></label><label>Shape<select id="rc"></select></label></fieldset></div>
+<div class="row" role="group" aria-label="Units"><button id="u-in">inches</button><button id="u-cm">cm</button></div></div>
+<div class="panel" id="fitp"><h2 id="fith"></h2><div class="pair">
+<label><span id="ls"></span><input id="stand" inputmode="decimal"></label>
+<label class="tv">Distance from sofa<input id="dist" inputmode="decimal"></label>
+<label class="tv">Between feet, A<input id="fa" inputmode="decimal" placeholder="optional"></label>
+<label class="tv">Between feet, B<input id="fb" inputmode="decimal" placeholder="optional"></label>
+<label class="tv" id="lfc">Between feet, C<input id="fc" inputmode="decimal" placeholder="optional"></label></div>
+<ul class="ans" id="ans"></ul></div>
+</div></main>
+<section class="text"><div class="panel"><h2>13 and 15 inch dimensions</h2><div class="scroll"><table><thead><tr><th></th><th>13.6″</th><th>15.3″</th></tr></thead><tbody><tr><th>Width</th><td>11.5 in <span>(29.3 cm)</span></td><td>13.0 in <span>(33.0 cm)</span></td></tr><tr><th>Height</th><td>7.2 in <span>(18.3 cm)</span></td><td>8.1 in <span>(20.6 cm)</span></td></tr><tr><th>Screen area</th><td>83 sq in</td><td>105 sq in</td></tr></tbody></table></div><h2>Sizes sold under these names</h2><div class="scroll"><table><thead><tr><th>Diagonal and shape</th><th>Width</th><th>Height</th><th>Area</th></tr></thead><tbody><tr><th>13.3″, 16:9</th><td>11.6 in <span>(29.4 cm)</span></td><td>6.5 in <span>(16.6 cm)</span></td><td>–</td></tr><tr><th>13.6″, 16:10</th><td>11.5 in <span>(29.3 cm)</span></td><td>7.2 in <span>(18.3 cm)</span></td><td>+10%</td></tr><tr><th>15.3″, 16:10</th><td>13.0 in <span>(33.0 cm)</span></td><td>8.1 in <span>(20.6 cm)</span></td><td>+39%</td></tr><tr><th>15.6″, 16:9</th><td>13.6 in <span>(34.5 cm)</span></td><td>7.6 in <span>(19.4 cm)</span></td><td>+38%</td></tr></tbody></table></div><p>Two screens with the same diagonal can have different shapes. Check both on the product page. Area is compared with the first row.</p><h2>Is the jump worth it?</h2><p>Between a 13.6 and a 15.3 of the same shape you gain 27% more screen. The drawing uses these two because they are the real sizes of the 13 and 15 inch MacBook Air.</p><h2>Which one to pick</h2><p><b>Pick the 13 if</b> weight and bag space come first, or you plug into a monitor at home.</p><p><b>Pick the 15 if</b> the laptop is your only screen and you often work with two windows.</p></div></section><footer><nav class="panel" aria-label="Comparisons"><h2>Popular comparisons</h2><div class="links"><div><h3>TVs</h3><ul><li><a href="55-vs-65-inch-tv.html">55 vs 65 inch</a></li><li><a href="65-vs-75-inch-tv.html">65 vs 75 inch</a></li><li><a href="50-vs-55-inch-tv.html">50 vs 55 inch</a></li><li><a href="75-vs-85-inch-tv.html">75 vs 85 inch</a></li><li><a href="43-vs-50-inch-tv.html">43 vs 50 inch</a></li><li><a href="43-vs-55-inch-tv.html">43 vs 55 inch</a></li><li><a href="32-vs-43-inch-tv.html">32 vs 43 inch</a></li></ul></div><div><h3>Monitors</h3><ul><li><a href="24-vs-27-inch-monitor.html">24 vs 27 inch</a></li><li><a href="27-vs-32-inch-monitor.html">27 vs 32 inch</a></li><li><a href="24-vs-32-inch-monitor.html">24 vs 32 inch</a></li><li><a href="27-vs-34-inch-monitor.html">27 vs 34 inch</a></li><li><a href="34-vs-49-inch-monitor.html">34 vs 49 inch</a></li></ul></div><div><h3>Laptops</h3><ul><li><a href="14-vs-16-inch-laptop.html">14 vs 16 inch</a></li><li><b aria-current="page">13 vs 15 inch</b></li><li><a href="13-vs-14-inch-laptop.html">13 vs 14 inch</a></li><li><a href="16-vs-17-inch-laptop.html">16 vs 17 inch</a></li></ul></div><div><h3>Tablets</h3><ul><li><a href="11-vs-13-inch-tablet.html">11 vs 13 inch</a></li></ul></div></div></nav><div class="panel"><h2>Before you buy</h2>
+<p>Sizes here are for the picture only, worked out from the diagonal and shape. The frame adds a little, so check the maker's outer width.</p>
+</div></footer>
+<script>
+const START={"type":"laptop","p":{"a":13.6,"b":15.3,"c":null,"ra":"16:10","rb":"16:10","rc":"16:10"}};
+/*CALC*/
+function size(d,r){const[a,b]=r.split(':').map(Number),k=d/Math.hypot(a,b);return{w:a*k,h:b*k,area:a*k*b*k}}
+const bigger=(a,b)=>(Math.max(a.area,b.area)/Math.min(a.area,b.area)-1)*100;
+const angle=(w,dist)=>2*Math.atan(w/2/dist)*180/Math.PI;
+const diagFor=(deg,dist,r)=>{const w=2*dist*Math.tan(deg*Math.PI/360),s=size(1,r);return w/s.w};
+function fit(w,stand,feet){
+  if(feet>0)return feet<=stand?(w<=stand?'fits':'over'):'no';
+  return w<=stand?'likely':'ask'}
+/*END*/
+{
+const $=i=>document.getElementById(i),KEY='screens1',T={
+tv:{pre:[[43,55],[55,65],[65,75],[75,85]],shapes:['16:9','21:9','4:3'],sizes:[43,50,55,65,75,85,98]},
+monitor:{pre:[[24,27],[27,32],[27,34],[34,49]],shapes:['16:9','16:10','21:9','32:9','3:2','5:4'],sizes:[22,24,27,32,34,38,49]},
+laptop:{pre:[[13.3,14],[14,15.6],[14,16],[15.6,17.3]],shapes:['16:10','16:9','3:2'],sizes:[13.3,14,15.6,16,17.3,18]},
+tablet:{pre:[[8.3,11],[10.9,13],[11,13],[11,14.6]],shapes:['4:3','1.45:1','3:2','16:10'],sizes:[8.3,10.9,11,12.9,13,14.6]}};
+const shapeOf=(t,d)=>t==='monitor'?(d>=45?'32:9':d===34?'21:9':'16:9'):t==='laptop'?([13.3,15.6,17.3].includes(d)?'16:9':'16:10'):t==='tablet'?([12.9,13].includes(d)?'4:3':d===10.9||d===11?'1.45:1':d<9?'3:2':'16:10'):'16:9';
+const mk=(t,[a,b,c=null])=>({a,b,c,ra:shapeOf(t,a),rb:shapeOf(t,b),rc:shapeOf(t,c)});
+const us=/^en-US/.test(navigator.language),fresh=()=>({type:'tv',view:'over',unit:us?'in':'cm',stand:us?60:150/2.54,dist:us?98:250/2.54,fa:null,fb:null,desk:us?55:140/2.54,pick:{tv:mk('tv',[55,65]),monitor:mk('monitor',[24,27]),laptop:mk('laptop',[14,15.6]),tablet:mk('tablet',[11,13])}});
+let S;try{S=JSON.parse(localStorage.getItem(KEY));if(!S?.pick?.laptop)S=fresh();S.pick.tablet??=mk('tablet',[11,13])}catch{S=fresh()}
+const num=t=>{t=t.trim().replace(',','.');return/^\d*\.?\d+$|^\d+\.$/.test(t)&&+t>0?+t:NaN};
+const U=()=>S.unit==='cm'?2.54:1,out=v=>v==null||Number.isNaN(v)?'':String(Math.round(v*U()*10)/10),len=v=>(v*U()).toFixed(1)+(S.unit==='cm'?' cm':' in');
+const inch=d=>String(d)+'″',P=()=>S.pick[S.type],ok=v=>v>0;
+const N='\\d{1,3}(?:-\\d)?',RX=new RegExp(`^#(tv|monitor|laptop|tablet)-(${N}(?:-vs-${N}){1,2})$`);
+const readHash=()=>{const m=location.hash.match(RX);if(!m)return;const v=m[2].split('-vs-').map(x=>+x.replace('-','.'));S.type=m[1];const p=P();if(v.every(ok)&&(p.a!==v[0]||p.b!==v[1]||(p.c??null)!==(v[2]??null))){S.pick[S.type]=mk(S.type,v);S.fa=S.fb=S.fc=null}};
+const list=()=>{const p=P();return['a','b','c'].filter(k=>k!=='c'||p.c!=null).map(k=>({k,d:p[k],r:p['r'+k],f:S['f'+k]}))};
+const setHash=()=>{if(START)return;const h=`#${S.type}-`+list().map(x=>String(x.d).replace('.','-')).join('-vs-');if(RX.test(h))try{history.replaceState(null,'',h)}catch{}};
+function form(){const p=P(),t=T[S.type];
+  for(const k in T)$('t-'+k).setAttribute('aria-pressed',S.type===k);
+  for(const k of['over','side'])$('v-'+k).setAttribute('aria-pressed',S.view===k);
+  for(const k of['in','cm'])$('u-'+k).setAttribute('aria-pressed',S.unit===k);
+  const three=p.c!=null;for(const k of'abc')$('d'+k).value=p[k]||'';$('fsc').hidden=!three;$('third').textContent=three?'Remove third':'Add a third';
+  for(const k of['ra','rb','rc'])$(k).innerHTML=t.shapes.map(s=>`<option${s===p[k]?' selected':''}>${s}</option>`).join('');
+  $('fitp').hidden=S.type==='laptop'||S.type==='tablet';document.querySelectorAll('.tv').forEach(e=>e.hidden=S.type!=='tv');if(!three)$('lfc').hidden=true;
+  $('fith').textContent=S.type==='tv'?'Will it suit your room?':'Will it fit your desk?';$('ls').textContent=S.type==='tv'?'Stand width':'Desk width';
+  $('stand').value=out(S.type==='tv'?S.stand:S.desk);for(const k of['dist','fa','fb','fc'])$(k).value=out(S[k]);draw()}
+function draw(){
+  const p=P(),t=T[S.type],Q=list();try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}
+  $('pre').innerHTML=t.pre.map(([a,b])=>`<button id="p${a}-${b}" data-p="${a},${b}" aria-pressed="${p.a===a&&p.b===b&&p.c==null}">${a} vs ${b}</button>`).join('');
+  const good=Q.every(x=>x.d>=5&&x.d<=200);$('warn').textContent=good?'':'Enter every diagonal, from 5 to 200 inches.';
+  const svg=$('pic');if(!good){for(const k of['big','sub','hd','tb','ans','note'])$(k).textContent='';svg.innerHTML='';svg.setAttribute('height',0);return}
+  setHash();Q.forEach(x=>x.s=size(x.d,x.r));
+  const o=[...Q].sort((x,y)=>x.s.area-y.s.area),lo=o[0],hi=o.at(-1),pc=bigger(lo.s,hi.s),pct=(x,y)=>Math.round(bigger(x.s,y.s));
+  $('big').textContent=pc<.5?`The ${Q.length===2?'two':'three'} screens have the same area`:`The ${inch(hi.d)} has ${Math.round(pc)}% more screen`+(Q.length>2?` than the ${inch(lo.d)}`:'');
+  const dl=(v,x,y)=>Math.abs(v)<.05?`the same ${x==='wider'?'width':'height'}`:`${len(Math.abs(v))} ${v>0?x:y}`;
+  $('sub').textContent=pc<.5?'':Q.length>2?`Step by step: ${inch(lo.d)} to ${inch(o[1].d)} adds ${pct(lo,o[1])}%, then ${inch(o[1].d)} to ${inch(hi.d)} adds ${pct(o[1],hi)}%.`:`It is ${dl(hi.s.w-lo.s.w,'wider','narrower')} and ${dl(hi.s.h-lo.s.h,'taller','shorter')} than the ${inch(lo.d)}.`;
+  $('hd').innerHTML='<th></th>'+Q.map(x=>`<th>${inch(x.d)}</th>`).join('');
+  $('tb').innerHTML=[['Width',x=>len(x.s.w)],['Height',x=>len(x.s.h)],['Extra area',x=>pct(lo,x)?`+${pct(lo,x)}%`:'–']].map(([n,f])=>`<tr><th>${n}</th>${Q.map(x=>`<td>${f(x)}</td>`).join('')}</tr>`).join('');
+  $('note').textContent=S.type==='laptop'?'Screen only: the body of a laptop is larger, and thin borders vary by model. The sheet in the drawing is A4.':S.type==='tablet'?'Screen only, without the border. Tablet shapes vary by model, so check yours. The sheet in the drawing is A4.':S.type==='tv'?'Drawn to scale. The person is 170 cm (5 ft 7 in) tall.':'Drawn to scale. Screen only, without the frame.';
+  answers(Q);scene(Q)}
+function answers(Q){const o=[],tv=S.type==='tv',w=tv?S.stand:S.desk;
+  if(!tv&&S.type!=='monitor'){$('ans').innerHTML='';return}
+  if(ok(w))for(const{s,d,f}of Q){
+    if(!tv){o.push([`${inch(d)}: ${s.w<=w?'fits':'wider than the desk'}`,s.w<=w?`${len(w-s.w)} of desk width left over.`:`The screen is ${len(s.w-w)} wider.`]);continue}
+    const r=fit(s.w,w,f);o.push([`${inch(d)}: ${{fits:'fits your stand',over:'feet fit, screen overhangs',no:'does not fit on its feet',likely:'should fit',ask:'depends on its feet'}[r]}`,
+    {fits:'Both the feet and the screen are within the stand.',over:`The screen sticks out ${len((s.w-w)/2)} on each side.`,no:`The feet are ${len(f-w)} wider than the stand. Consider a wall mount or a central stand.`,likely:`The screen is ${len(w-s.w)} narrower than the stand. Check the outer width.`,ask:`The screen is ${len(s.w-w)} wider than the stand. Enter the distance between its feet to be sure.`}[r]])}
+  else o.push([`Enter the ${tv?'stand':'desk'} width`,'']);
+  if(tv&&ok(S.dist)){const say=x=>{const g=angle(x.s.w,S.dist);return`${inch(x.d)} ${g<29.5?'will look small':g>40.5?'will feel very large':'suits it'}`};
+    o.push([`From your sofa: about ${Math.round(diagFor(30,S.dist,'16:9'))} to ${Math.round(diagFor(40,S.dist,'16:9'))} inches`,`At this distance: ${Q.map(say).join(', ')}.`])}
+  $('ans').innerHTML=o.map(([h,x])=>`<li><b>${h}</b>${x}</li>`).join('')}
+function scene(Q){
+  const svg=$('pic'),W=svg.clientWidth||340,tv=S.type==='tv',mon=S.type==='monitor',flat=!tv&&!mon,side=S.view==='side',c=1/2.54,sum=v=>v.reduce((x,y)=>x+y,0),mw=Math.max(...Q.map(x=>x.s.w)),mh=Math.max(...Q.map(x=>x.s.h));
+  const base=tv?50*c:mon?14*c:0,sw=tv?(ok(S.stand)?S.stand:0):mon?(ok(S.desk)?S.desk:0):0;
+  const gap=(tv?18:mon?10:3)*c,cols=side?Q.map(x=>Math.max(x.s.w,tv?sw:0)):[Math.max(mw,sw)],n=Q.length;
+  const ex=tv?46*c:flat?21*c:0,span=mon&&side?Math.max(sw,sum(cols)+gap*(n-1)):sum(cols)+gap*(cols.length-1);
+  const tw=span+(ex?ex+gap:0)+gap*2,th=Math.max(base+mh,tv?170*c:flat?29.7*c:0)*1.04,fl=flat?8:26,top=34,k=Math.min(W/tw,(W<500?330:470)/th),H=th*k+fl+top,ox=(W-tw*k)/2,X=v=>ox+v*k,Y=v=>H-fl-v*k;
+  let o=mon?`<rect x="${X(gap+(span-sw)/2)}" y="${H-fl}" width="${sw*k}" height="${fl}" rx="3" fill="var(--wood)"/>`:`<rect y="${H-fl}" width="${W}" height="${fl}" fill="var(--${tv?'floor':'wood'})"/>`;
+  const stand=cx=>tv&&sw?`<rect x="${X(cx-sw/2)}" y="${Y(45*c)}" width="${sw*k}" height="${37*c*k}" rx="3" fill="var(--wood)"/><path d="M${X(cx-sw*.4)} ${Y(8*c)}V${Y(0)}M${X(cx+sw*.4)} ${Y(8*c)}V${Y(0)}" stroke="var(--floor)" stroke-width="5"/><path d="M${X(cx)} ${Y(43*c)}V${Y(10*c)}" stroke="#0004" stroke-width="2"/>`:'';
+  const legs=(cx,{s,f})=>{const q=(ok(f)?f:s.w*.7)/2;return tv?`<path d="M${X(cx-q)} ${Y(45*c)}V${Y(base)}M${X(cx+q)} ${Y(45*c)}V${Y(base)}" stroke="var(--ink)" stroke-width="4"/>`:mon?`<path d="M${X(cx)} ${Y(0)}V${Y(base)}" stroke="var(--ink)" stroke-width="8"/><path d="M${X(cx-11*c)} ${Y(0)-2}H${X(cx+11*c)}" stroke="var(--ink)" stroke-width="5"/>`:''};
+  const scr=(cx,{s,k:q})=>`<rect x="${X(cx-s.w/2)}" y="${Y(base+s.h)}" width="${s.w*k}" height="${s.h*k}" fill="var(--${q})" stroke="var(--bi)" stroke-width="3" rx="2"/>`;
+  const txt=(x,y,q,z,mid)=>`<text x="${x}" y="${y}" ${mid?'text-anchor="middle"':''} font-size="${z}" font-weight="700" style="fill:${q.k==='b'?'var(--bi)':'#fff'}">${inch(q.d)}</text>`;
+  const mid=(cx,q)=>txt(X(cx),Y(base+q.s.h/2)+7,q,Math.max(14,Math.min(30,q.s.w*k*.16)),1);
+  if(side){const used=sum(cols),g=mon?(span-used)/(n+1):gap;let x=gap+(mon?g:0);Q.forEach((q,i)=>{const cx=x+cols[i]/2;o+=stand(cx)+legs(cx,q)+scr(cx,q)+mid(cx,q);x+=cols[i]+g})}
+  else{const cx=gap+span/2,z=[...Q].sort((x,y)=>y.s.area-x.s.area);o+=stand(cx)+legs(cx,z[0])+z.map(q=>scr(cx,q)).join('');
+    z.slice(0,-1).forEach((q,i)=>{if(z.slice(i+1).some(m=>m.s.w>q.s.w||m.s.h>q.s.h))o+=`<rect x="${X(cx-q.s.w/2)}" y="${Y(base+q.s.h)}" width="${q.s.w*k}" height="${q.s.h*k}" fill="none" stroke="var(--${q.k})" stroke-width="3" stroke-dasharray="7 5"/>`});
+    if(z.slice(0,-1).every((q,i)=>(q.s.h-z[i+1].s.h)*k>26))o+=z.slice(0,-1).map(q=>txt(X(cx-q.s.w/2)+10,Y(base+q.s.h)+21,q,16)).join('');
+    else{const y=Y(base+mh)-31,l=X(cx-mw/2);o+=z.slice(0,-1).map((q,i)=>`<rect x="${l+i*64}" y="${y}" width="58" height="24" rx="4" fill="var(--${q.k})" stroke="var(--bi)"/>`+txt(l+i*64+29,y+17,q,15,1)).join('')}
+    o+=mid(cx,z.at(-1))}
+  if(tv){const x=gap+span+gap+ex/2,h=170*c,q=v=>v*h;o+=`<g fill="var(--who)"><circle cx="${X(x)}" cy="${Y(q(.93))}" r="${q(.068)*k}"/><path d="M${X(x-q(.125))} ${Y(q(.45))}V${Y(q(.76))}Q${X(x-q(.125))} ${Y(q(.85))} ${X(x)} ${Y(q(.85))}T${X(x+q(.125))} ${Y(q(.76))}V${Y(q(.45))}H${X(x+q(.085))}V${Y(0)}H${X(x+q(.012))}V${Y(q(.42))}H${X(x-q(.012))}V${Y(0)}H${X(x-q(.085))}V${Y(q(.45))}z"/></g>`}
+  if(flat){const x=gap+span+gap;o+=`<rect x="${X(x)}" y="${Y(29.7*c)}" width="${21*c*k}" height="${29.7*c*k}" fill="#fff" stroke="var(--bi)" stroke-width="1.5"/><path d="${[.2,.3,.4,.5,.6].map((v,i)=>`M${X(x+3*c)} ${Y(29.7*c*(1-v))}H${X(x+(i===4?12:18)*c)}`).join('')}" stroke="#93706f" stroke-width="2"/><text x="${X(x+10.5*c)}" y="${Y(4*c)}" text-anchor="middle" font-size="15" font-weight="700" style="fill:#2a0f14">A4</text>`}
+  svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('aria-label',`${Q.map(q=>inch(q.d)).join(', ')} ${S.type} screens drawn to scale`);svg.innerHTML=o}
+document.addEventListener('input',e=>{const i=e.target.id,v=e.target.value,p=P();
+  if(/^d[abc]$/.test(i))p[i[1]]=num(v);else if(/^r[abc]$/.test(i))p[i]=v;else if(i==='stand')S[S.type==='tv'?'stand':'desk']=num(v)/U();else if(['dist','fa','fb','fc'].includes(i))S[i]=v.trim()?num(v)/U():null;else return;draw()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const[k,v]=b.id.split('-');
+  if(b.id==='third'){const p=P(),z=T[S.type].sizes,hi=Math.max(p.a||0,p.b||0),lo=Math.min(p.a||hi,p.b||hi);if(p.c!=null)p.c=null;else{p.c=z.find(x=>x>hi)??z.findLast(x=>x<lo)??z[0];p.rc=shapeOf(S.type,p.c)}S.fc=null}
+  else if(b.dataset.p)S.pick[S.type]=mk(S.type,b.dataset.p.split(',').map(Number));else if(k==='t')S.type=v;else if(k==='v')S.view=v;else if(k==='u')S.unit=v;else return;
+  if(b.dataset.p)S.fa=S.fb=S.fc=null;form();$(b.id)?.focus({preventScroll:true})});
+addEventListener('hashchange',()=>{if(!START){readHash();form()}});
+let lw=0;const ro=new ResizeObserver(()=>{const w=$('pic').clientWidth;if(w!==lw){lw=w;draw()}});ro.observe($('pic'));
+if(START){const o=S.pick[START.type];if(S.type!==START.type||o.a!==START.p.a||o.b!==START.p.b)S.fa=S.fb=S.fc=null;S.type=START.type;S.pick[S.type]={...START.p}}else readHash();
+form()}
+</script></body></html>
